@@ -161,8 +161,6 @@ def main():
                     f"{format_duration(target_seconds)}，跳过本次自动阅读。"
                 )
                 logging.info(message)
-                if PUSH_METHOD not in (None, ''):
-                    push(message, PUSH_METHOD, is_success=True)
                 return
             logging.info(
                 "距目标还差 %s，本次计划阅读 %d 次（每次约 %d 秒）。",
